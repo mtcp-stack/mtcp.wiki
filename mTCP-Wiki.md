@@ -116,7 +116,7 @@ ixgbe-3.17.3
 
 ### Publications
 
-**mTCP: A Highly Scalable User-level TCP Stack for Multicore Systems**<br>
+**[mTCP: A Highly Scalable User-level TCP Stack for Multicore Systems](http://www.ndsl.kaist.edu/~notav/nsdi14-jeong.pdf)**<br>
 EunYoung Jeong, Shinae Woo, Muhammad Jamshed, Haewon Jeong, Sunghwan Ihm, Dongsu Han, and KyoungSoo Park <br>
 In Proceedings of the 11th USENIX Symposium on Networked Systems Design and Implementation (NSDI'14)
 Seattle, WA, April 2014
