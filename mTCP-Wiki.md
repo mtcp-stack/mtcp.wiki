@@ -46,8 +46,6 @@ While designing the TCP stack, we consider following primitives for performance 
 
 Our TCP implementation follows the original TCP specification, RFC793. It supports basic TCP features such as connection management, reliable data transfer, flow control, and congestion control. mTCP also implements popular options such as timestamp, MSS, and window scaling. For congestion control, mTCP implements NewReno.
 
-Our programming interface preserves as much as possible the most commonly-used semantics for easy migration of applications. We introduce our user-level socket API and an event system as below.
-
 ### Application Interface
 
 Our programming interface preserves as much as possible the most commonly-used semantics for easy migration of applications. We introduce our user-level socket API and an event system as below.
@@ -84,9 +82,42 @@ while (1) {
     }
 }
 ```
-
 <div align="center">
     <b> Figure 3. Sample event-driven mTCP application </b>
 </div>
 
-As in Figure 2, you can program with mTCP just as you do with Linux epoll and sockets. One difference is that the mTCP functions require `mctx` (mTCP thread context) for all functions, managing resources independently among different threads for core-scalability.
+As in Figure 2, you can program with mTCP just as you do with Linux `epoll` and sockets. One difference is that the mTCP functions require `mctx` (mTCP thread context) for all functions, managing resources independently among different threads for core-scalability.
+
+### Performance
+
+We first show mTCP's scalability with a benchmark for a server sending a short (64B) message. All servers are multi-threaded with a single listening port. Figure 3 shows the performance as a function of the number of CPU cores. While Linux shows poor scaling due to a shared accept queue, and Linux with SO_REUSEPORT scales but not linearly, mTCP scales almost linearly with the number of CPU cores. On 8 cores, mTCP shows 25x, 5x, 3x higher performance over Linux, Linux+`SO_REUSEPORT`, and MegaPipe, respectively.
+
+<div align="center">
+    <img src="http://shader.kaist.edu/mtcp/message.png" height="240">
+    <div><b> Figure 4. Small message transaction benchmark </b></div>
+</div>
+
+To gauge the performance of lighttpd in a realistic setting, we run a test by extracting the static file workload from SpecWeb2009 as <a href="http://pdos.csail.mit.edu/papers/affinity-accept:eurosys12.pdf">Affinity-Accept</a> and <a href="http://www.eecs.berkeley.edu/~sylvia/papers/osdi2012_megapipe.pdf">MegaPipe</a> did. Figure 4 shows that mTCP improves the throughput by 3.2x, 2.2x, 1.5x over Linux, REUSEPORT, and MegaPipe, respectively.
+
+For lighttpd, we changed only ~65 LoC to use mTCP-specific event and socket function calls. For multi-threading, a total of ~800 lines were modified out of lighttpd's ~40,000 LoC.
+
+<div align="center">
+    <img src="http://shader.kaist.edu/mtcp/lighttpd.png" height="240">
+    <div><b> Figure 5. Performance of lighttpd for static file workload from SpecWeb2009 </b></div>
+</div>
+
+**Experiment setup:**
+
+1 Intel Xeon E5-2690 @ 2.90 GHz (octacore)<br>
+32 GB RAM (4 memory channels)<br>
+1~2 Intel dual port 82599 10 GbE NIC<br>
+Linux 2.6.32 (for mTCP), Linux 3.1.3 (for MegaPipe), Linux 3.10.12<br>
+ixgbe-3.17.3
+
+### Publications
+
+**mTCP: A Highly Scalable User-level TCP Stack for Multicore Systems**<br>
+EunYoung Jeong, Shinae Woo, Muhammad Jamshed, Haewon Jeong, Sunghwan Ihm, Dongsu Han, and KyoungSoo Park <br>
+In Proceedings of the 11th USENIX Symposium on Networked Systems Design and Implementation (NSDI'14)
+Seattle, WA, April 2014
+
