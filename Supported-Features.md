@@ -1,0 +1,33 @@
+(This document is under construction.)
+### Supported Features
+* ARP (arp.c)
+* ICMP (icmp.c, partial): only responding to ICMP echo message
+* Routing: Static only (ip_out.c)
+
+### Supported TCP Features
+* Congestion control: New Reno (tcp_in/out.c)
+* Fast retransmission (tcp_in/out.c)
+* Retransmission timeout
+* Timestamp option (tcp_in/out.c)
+* Window scale option (tcp_in/out.c)
+* Priority packet queueing for control packets
+
+### Unsupported Features
+* UDP
+* DHCP
+* IP fragmentation
+* IP checksum offload (ip_out.c: IPOutput())
+
+### Unsupported TCP Features
+* SACK
+* DSACK
+* FACK
+* Challenge ACK
+* SYN cookies
+* FastOPEN
+* F-RTO
+* MTU discovery
+* Keepalive
+* ER-TCP
+* TCP checksum offload (tcp_out.c: TCPSendPacket())
+* TCP segmentation offload (tcp_out.c: FlushTCPSendingBuffer())
