@@ -3,6 +3,8 @@
 * ARP (arp.c)
 * ICMP (icmp.c, partial): only responding to ICMP echo message
 * Routing: Static only (ip_out.c)
+* Event system: mtcp_epoll
+* Non-blocking socket functions (api.c, core.c)
 
 ### Supported TCP Features
 * Congestion control: New Reno (tcp_in/out.c)
@@ -17,6 +19,7 @@
 * DHCP
 * IP fragmentation
 * IP checksum offload (ip_out.c: IPOutput())
+* Blocking socket functions (api.c, core.c)
 
 ### Unsupported TCP Features
 * SACK
