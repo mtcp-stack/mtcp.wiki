@@ -34,3 +34,4 @@
 * ER-TCP
 * TCP checksum offload (tcp_out.c: TCPSendPacket())
 * TCP segmentation offload (tcp_out.c: FlushTCPSendingBuffer())
+* Nagle's algorithm
