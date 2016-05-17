@@ -13,4 +13,4 @@
 * [mtcp_read](http://shader.kaist.edu/mtcp/man/mtcp_read.html)
 * [mtcp_setsockopt](http://shader.kaist.edu/mtcp/man/mtcp_setsockopt.html)
 * [mtcp_socket](http://shader.kaist.edu/mtcp/man/mtcp_socket.html)
-* [mtcp_write](./mtcp_write)
+* [mtcp_write](http://shader.kaist.edu/mtcp/man/mtcp_write.html)
