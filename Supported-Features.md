@@ -23,6 +23,7 @@ _Features highlighted in **bold** will be implemented next._
 * **Large receive offload**
 * **Virtualization support**
 * **Increase support for # of cores to > 16**
+* **FreeBSD version**
 * DHCP
 * IP fragmentation
 * **IP checksum offload** (ip_out.c: IPOutput())
