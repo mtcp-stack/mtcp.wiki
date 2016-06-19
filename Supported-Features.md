@@ -1,4 +1,7 @@
-(This document is under construction.)
+(This document is under construction.) 
+
+_Features highlighted as **bold** will be implemented next._
+
 ### Supported Features
 * ARP (arp.c)
 * ICMP (icmp.c, partial): only responding to ICMP echo message
@@ -15,10 +18,13 @@
 * Priority packet queueing for control packets
 
 ### Unsupported Features
-* UDP
+* **UDP**
+* **DNS**
+* **Large receive offload**
+* **Virtualization support**
 * DHCP
 * IP fragmentation
-* IP checksum offload (ip_out.c: IPOutput())
+* **IP checksum offload** (ip_out.c: IPOutput())
 * Blocking socket functions (api.c, core.c)
 
 ### Unsupported TCP Features
@@ -32,6 +38,7 @@
 * MTU discovery
 * Keepalive
 * ER-TCP
-* TCP checksum offload (tcp_out.c: TCPSendPacket())
-* TCP segmentation offload (tcp_out.c: FlushTCPSendingBuffer())
+* **TCP checksum offload** (tcp_out.c: TCPSendPacket())
+* **TCP segmentation offload** (tcp_out.c: FlushTCPSendingBuffer())
+* **Multiple listening ports**
 * Nagle's algorithm
