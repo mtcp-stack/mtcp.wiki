@@ -1,6 +1,6 @@
 (This document is under construction.) 
 
-_Features highlighted as **bold** will be implemented next._
+_Features highlighted in **bold** will be implemented next._
 
 ### Supported Features
 * ARP (arp.c)
@@ -22,6 +22,7 @@ _Features highlighted as **bold** will be implemented next._
 * **DNS**
 * **Large receive offload**
 * **Virtualization support**
+* **Increase support for # of cores to > 16**
 * DHCP
 * IP fragmentation
 * **IP checksum offload** (ip_out.c: IPOutput())
