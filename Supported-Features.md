@@ -18,6 +18,7 @@ _Features highlighted in **bold** will be implemented next._
 * Priority packet queueing for control packets
 
 ### Unsupported Features
+* **mTCP applications should communicate across multiple hops (beyond gateways)**
 * **UDP**
 * **DNS**
 * **Large receive offload**
