@@ -27,7 +27,6 @@ _Features highlighted in **bold** will be implemented next._
 * **FreeBSD version**
 * DHCP
 * IP fragmentation
-* **IP checksum offload** (ip_out.c: IPOutput())
 * Blocking socket functions (api.c, core.c)
 
 ### Unsupported TCP Features
