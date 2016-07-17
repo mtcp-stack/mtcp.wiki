@@ -28,6 +28,7 @@ _Features highlighted in **bold** will be implemented next._
 * DHCP
 * IP fragmentation
 * Blocking socket functions (api.c, core.c)
+* mTCP sendfile (mtcp_sendfile() is essential for large file transfers)
 
 ### Unsupported TCP Features
 * SACK
