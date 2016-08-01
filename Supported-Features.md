@@ -26,7 +26,7 @@ _Features highlighted in **bold** will be implemented next._
 * **Increase support for # of cores to > 16**
 * **FreeBSD version**
 * DHCP
-* IP fragmentation
+* IP fragmentation (solve it with dpdk's ip frag & reassembly lib?: http://dpdk.org/doc/guides-16.07/prog_guide/ip_fragment_reassembly_lib.html)
 * Blocking socket functions (api.c, core.c)
 * mTCP sendfile (mtcp_sendfile() is essential for large file transfers)
 
