@@ -21,7 +21,6 @@ _Features highlighted in **bold** will be implemented next._
 * **mTCP applications should communicate across multiple hops (beyond gateways)**
 * **UDP**
 * **DNS**
-* **Large receive offload**
 * **Virtualization support**
 * **Increase support for # of cores to > 16**
 * **FreeBSD version**
