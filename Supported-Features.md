@@ -16,6 +16,8 @@ _Features highlighted in **bold** will be implemented next._
 * Timestamp option (tcp_in/out.c)
 * Window scale option (tcp_in/out.c)
 * Priority packet queueing for control packets
+* TCP checksum offload (tcp_out.c)
+
 
 ### Unsupported Features
 * **mTCP applications should communicate across multiple hops (beyond gateways)**
@@ -40,7 +42,6 @@ _Features highlighted in **bold** will be implemented next._
 * MTU discovery
 * Keepalive
 * ER-TCP
-* **TCP checksum offload** (tcp_out.c: TCPSendPacket())
 * **TCP segmentation offload** (tcp_out.c: FlushTCPSendingBuffer())
 * **Multiple listening ports**
 * Nagle's algorithm
