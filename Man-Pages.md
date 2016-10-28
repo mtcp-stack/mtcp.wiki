@@ -16,3 +16,4 @@
 * [mtcp_write](http://shader.kaist.edu/mtcp/man/mtcp_write.html)
 * [mtcp_getsockname](http://shader.kaist.edu/mtcp/man/mtcp_getsockname.html)
 * [mtcp_getpeername](http://shader.kaist.edu/mtcp/man/mtcp_getpeername.html)
+* [mtcp_recv](http://shader.kaist.edu/mtcp/man/mtcp_recv.html)
