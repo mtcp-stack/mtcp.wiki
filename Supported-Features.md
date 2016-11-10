@@ -17,6 +17,7 @@ _Features highlighted in **bold** will be implemented next._
 * Window scale option (tcp_in/out.c)
 * Priority packet queueing for control packets
 * TCP checksum offload (tcp_out.c)
+* Multiple listening ports
 
 
 ### Unsupported Features
@@ -43,5 +44,4 @@ _Features highlighted in **bold** will be implemented next._
 * Keepalive
 * ER-TCP
 * **TCP segmentation offload** (tcp_out.c: FlushTCPSendingBuffer())
-* **Multiple listening ports**
 * Nagle's algorithm
