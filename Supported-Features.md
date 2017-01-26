@@ -28,11 +28,10 @@ _Features highlighted in **bold** will be implemented next._
 * **Increase support for # of cores to > 16**
 * **FreeBSD version**
 * DHCP
-* IP fragmentation (solve it with dpdk's [ip frag & reassembly lib](http://dpdk.org/doc/guides-16.04/prog_guide/ip_fragment_reassembly_lib.html)?)
+* IP fragmentation (solve it with dpdk's [ip frag & reassembly lib](http://dpdk.org/doc/guides-16.11/prog_guide/ip_fragment_reassembly_lib.html)?)
 * Blocking socket functions (api.c, core.c)
 * mTCP sendfile (mtcp_sendfile() is essential for large file transfers)
 * Support for Intel XL710 adapters.
-* Upgrade dpdk support to the latest version (16.07~)
 
 ### Unsupported TCP Features
 * SACK
