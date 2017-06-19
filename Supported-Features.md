@@ -9,6 +9,7 @@ _Features highlighted in **bold** will be implemented next._
 * Event system: mtcp_epoll
 * Non-blocking socket functions (api.c, core.c)
 * Support for Intel XL710 adapters.
+* Increase support for # of cores to > 16.
 
 ### Supported TCP Features
 * Congestion control: New Reno (tcp_in/out.c)
@@ -26,7 +27,6 @@ _Features highlighted in **bold** will be implemented next._
 * **UDP**
 * **DNS**
 * **Virtualization support**
-* **Increase support for # of cores to > 16**
 * **FreeBSD version**
 * DHCP
 * IP fragmentation (solve it with dpdk's [ip frag & reassembly lib](http://dpdk.org/doc/guides-16.11/prog_guide/ip_fragment_reassembly_lib.html)?)
