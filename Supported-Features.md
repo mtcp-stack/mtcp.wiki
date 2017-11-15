@@ -10,7 +10,7 @@ _Features highlighted in **bold** will be implemented next._
 * Non-blocking socket functions (api.c, core.c)
 * Support for Intel XL710 adapters. (dpdk_module.c)
 * Increase support for # of cores to > 16. (mtcp.h)
-* mTCP applications should communicate across multiple hops (beyond gateways) (config.c, ip_out.c)
+* mTCP apps should communicate across multiple hops (beyond gateways) (config.c, ip_out.c)
 
 
 ### Supported TCP Features
