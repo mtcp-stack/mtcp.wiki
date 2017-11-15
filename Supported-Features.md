@@ -6,10 +6,12 @@ _Features highlighted in **bold** will be implemented next._
 * ARP (arp.c)
 * ICMP (icmp.c, partial): only responding to ICMP echo message
 * Routing: Static only (ip_out.c)
-* Event system: mtcp_epoll
+* Event system: mtcp_epoll (eventpoll.c)
 * Non-blocking socket functions (api.c, core.c)
-* Support for Intel XL710 adapters.
-* Increase support for # of cores to > 16.
+* Support for Intel XL710 adapters. (dpdk_module.c)
+* Increase support for # of cores to > 16. (mtcp.h)
+* mTCP applications should communicate across multiple hops (beyond gateways) (config.c, ip_out.c)
+
 
 ### Supported TCP Features
 * Congestion control: New Reno (tcp_in/out.c)
@@ -23,7 +25,6 @@ _Features highlighted in **bold** will be implemented next._
 
 
 ### Unsupported Features
-* **mTCP applications should communicate across multiple hops (beyond gateways)**
 * **UDP**
 * **DNS**
 * **Virtualization support**
