@@ -30,7 +30,7 @@ _Features highlighted in **bold** will be implemented next._
 * **Virtualization support**
 * **FreeBSD version**
 * DHCP
-* IP fragmentation (solve it with dpdk's [ip frag & reassembly lib](http://dpdk.org/doc/guides-16.11/prog_guide/ip_fragment_reassembly_lib.html)?)
+* IP fragmentation (solve it with dpdk's [ip frag & reassembly lib](https://doc.dpdk.org/guides/prog_guide/ip_fragment_reassembly_lib.html?)
 * Blocking socket functions (api.c, core.c)
 * Support for ``eventfd`` system call
 * mTCP sendfile (mtcp_sendfile() is essential for large file transfers)
