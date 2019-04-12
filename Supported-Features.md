@@ -35,6 +35,7 @@ _Features highlighted in **bold** will be implemented next._
 * Support for ``eventfd`` system call
 * mTCP sendfile (mtcp_sendfile() is essential for large file transfers)
 * **Support for AF_XDP sockets**
+* Support for IPv6
 
 ### Unsupported TCP Features
 * SACK
